@@ -8,7 +8,7 @@
 	},
 	"id": "junotrion.keep-going",
 	"name": "Miscellaneous Quotes",
-	"version": "v1.1.1",
+	"version": "v1.1.2",
 	"developer": "junotrion",
 	"description": "These quotes do something to you..........",
 	"dependencies": {

@@ -1,3 +1,6 @@
+# 1.1.2
+- added some more quotes
+
 # 1.1.1
 - fixed the editor button still being visible in playtest (thanks Ery for pointing this out)
 

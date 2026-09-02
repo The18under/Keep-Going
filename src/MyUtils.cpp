@@ -16,7 +16,7 @@ void MotivationPopup() {
         "Every level needs a triple spike.\n-Michigun",
         "Doubt kills more dreams than failure ever will.\n-Suzy Kassem",
         "Keep your face always towards the sunshine,and shadows will fall behind you.\n-Walt Whitman",
-        "Whether you think you can or you cant't, you're right.\n-Henry Ford",
+        "Whether you think you can or you can't, you're right.\n-Henry Ford",
         "The happiness of your life depends on the quality of your thoughts.\n-Marcus Aurelius",
         "You do not find the happy life.You make it.\n-Camilla Eyring Kimball",
         "Folks are usually about as happy as they make their mindds to be.\n-Abraham Lincoln",
@@ -42,6 +42,12 @@ void MotivationPopup() {
         "C++ standard writers deciding what's UB by throwing blindfolded darts\n-HJfod",
         "The editor is where the men go to die\n-fleeym",
         "Wow, I can't believe they made windows 11 open source\n-mat",
+        "I am Lancer deltarune\n-lancer",
+        "press ALT+F4 to automatically complete the level\n-DashMastering2",
+        "rickrolled\n-junotrion",
+        "1.80e308\n-junotrion",
+        "the severity of the situation is grows worse\n-Severity NWS",
+        "Don't forget to feed me with a spoon\n-Lancer",
     };
 
     
@@ -90,6 +96,9 @@ void MotivationPopup() {
  "You ever drink soy sauce straight from the packet\n-junotrion",
  "Birds of the angry\n-junotrion",
  "The RECENT TAB\n-EVW",
+ "I am Lancer deltarune\n-lancer",
+ "press ALT+F4 to automatically complete the level\n-DashMastering2",
+ "rickrolled\n-junotrion",
     };
 
 auto display = geode::Mod::get()->getSettingValue<double>("Death-qoutes-showtime");
