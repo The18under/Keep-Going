@@ -1,3 +1,6 @@
+# 1.1.3
+- ported the mod over to 2.2091 
+
 # 1.1.2
 - added some more quotes
 

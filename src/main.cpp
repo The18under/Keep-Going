@@ -30,12 +30,17 @@ button->setLayoutOptions(
 );
 
 button->setID("chat-bubble.png"_spr);
-auto menu = this->getChildByID("right-button-menu");
+auto menu = m_mainLayer->getChildByID("right-button-menu");
 auto value = Mod::get()->getSettingValue<bool>("Enable-quotes-pause");
-	if(value) {
+	if(value) { 
+	    if(menu != nullptr){
 		menu->addChild(button);
 		menu->updateLayout();
-		 }
+				}
+				else{
+					geode::log::info("menu is nullptr");
+				}
+			}
 		 return;
 	}
 
@@ -95,7 +100,7 @@ class $modify(MyEditorUI, EditorUI) {
 		myButton->setContentSize({40.0f, 40.0f});
 
 		if(auto btnSprite = myButton->getNormalImage()) {
-			btnSprite->setPosition({ 20.0f, 20.0f});
+			btnSprite->setPosition({ 20.0f, 23.0f});
 		}
 
 		auto options = AxisLayoutOptions::create();
@@ -111,7 +116,7 @@ class $modify(MyEditorUI, EditorUI) {
 		this->m_uiItems->addObject(myButton);
 		}
 	if(auto btnSprite = myButton->getNormalImage()) {
-			btnSprite->setPositionX(btnSprite->getPositionX() - 4.0f); 
+			btnSprite->setPositionX(btnSprite->getPositionX() + 2.0f); 
 		} 
 	}
 	
